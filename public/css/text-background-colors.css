@@ -1,0 +1,287 @@
+.text-custom-mono-100 {
+  color: #cbeeea;
+}
+
+.text-custom-mono-200 {
+  color: #a6e2db;
+}
+
+.text-custom-mono-300 {
+  color: #81d5cc;
+}
+
+.text-custom-mono-400 {
+  color: #5dc9bc;
+}
+
+.text-custom-mono-500 {
+  color: #3db8aa;
+}
+
+.text-custom-mono-600 {
+  color: #319388;
+}
+
+.text-custom-mono-700 {
+  color: #256e66;
+}
+
+.text-custom-mono-800 {
+  color: #184a44;
+}
+
+.text-custom-mono-900 {
+  color: #0c2522;
+}
+
+.text-custom-generic1 {
+  color: #3db8aa;
+}
+
+.text-custom-generic2 {
+  color: #3db88b;
+}
+
+.text-custom-generic3 {
+  color: #3db86c;
+}
+
+.text-custom-generic4 {
+  color: #3db84d;
+}
+
+.text-custom-generic5 {
+  color: #3db84d;
+}
+
+.text-custom-generic6 {
+  color: #6ab83d;
+}
+
+.text-custom-matching1 {
+  color: #3db8aa;
+}
+
+.text-custom-matching2 {
+  color: #3da7b8;
+}
+
+.text-custom-matching3 {
+  color: #3d89b8;
+}
+
+.text-custom-matching4 {
+  color: #3d6ab8;
+}
+
+.text-custom-matching5 {
+  color: #3d6ab8;
+}
+
+.text-custom-matching6 {
+  color: #4d3db8;
+}
+
+.text-custom-analogous1 {
+  color: #3db8aa;
+}
+
+.text-custom-analogous2 {
+  color: #3d89b8;
+}
+
+.text-custom-analogous3 {
+  color: #3db86c;
+}
+
+.text-custom-triadic1 {
+  color: #3db8aa;
+}
+
+.text-custom-triadic2 {
+  color: #aa3db8;
+}
+
+.text-custom-triadic3 {
+  color: #b8aa3d;
+}
+
+.text-custom-complimentary1 {
+  color: #3db8aa;
+}
+
+.text-custom-complimentary2 {
+  color: #3d3d3d;
+}
+
+.text-custom-splitcomplimentary1 {
+  color: #3db8aa;
+}
+
+.text-custom-splitcomplimentary2 {
+  color: #b83d89;
+}
+
+.text-custom-splitcomplimentary3 {
+  color: #b86c3d;
+}
+
+.text-custom-doublecomplimentary1 {
+  color: #3db8aa;
+}
+
+.text-custom-doublecomplimentary2 {
+  color: #4bb83d;
+}
+
+.text-custom-doublecomplimentary3 {
+  color: #aa3db8;
+}
+
+.text-custom-doublecomplimentary4 {
+  color: #b83d4b;
+}
+
+.bg-custom-mono-100 {
+  background-color: #cbeeea;
+}
+
+.bg-custom-mono-200 {
+  background-color: #a6e2db;
+}
+
+.bg-custom-mono-300 {
+  background-color: #81d5cc;
+}
+
+.bg-custom-mono-400 {
+  background-color: #5dc9bc;
+}
+
+.bg-custom-mono-500 {
+  background-color: #3db8aa;
+}
+
+.bg-custom-mono-600 {
+  background-color: #319388;
+}
+
+.bg-custom-mono-700 {
+  background-color: #256e66;
+}
+
+.bg-custom-mono-800 {
+  background-color: #184a44;
+}
+
+.bg-custom-mono-900 {
+  background-color: #0c2522;
+}
+
+.bg-custom-generic1 {
+  background-color: #3db8aa;
+}
+
+.bg-custom-generic2 {
+  background-color: #3db88b;
+}
+
+.bg-custom-generic3 {
+  background-color: #3db86c;
+}
+
+.bg-custom-generic4 {
+  background-color: #3db84d;
+}
+
+.bg-custom-generic5 {
+  background-color: #3db84d;
+}
+
+.bg-custom-generic6 {
+  background-color: #6ab83d;
+}
+
+.bg-custom-matching1 {
+  background-color: #3db8aa;
+}
+
+.bg-custom-matching2 {
+  background-color: #3da7b8;
+}
+
+.bg-custom-matching3 {
+  background-color: #3d89b8;
+}
+
+.bg-custom-matching4 {
+  background-color: #3d6ab8;
+}
+
+.bg-custom-matching5 {
+  background-color: #3d6ab8;
+}
+
+.bg-custom-matching6 {
+  background-color: #4d3db8;
+}
+
+.bg-custom-analogous1 {
+  background-color: #3db8aa;
+}
+
+.bg-custom-analogous2 {
+  background-color: #3d89b8;
+}
+
+.bg-custom-analogous3 {
+  background-color: #3db86c;
+}
+
+.bg-custom-triadic1 {
+  background-color: #3db8aa;
+}
+
+.bg-custom-triadic2 {
+  background-color: #aa3db8;
+}
+
+.bg-custom-triadic3 {
+  background-color: #b8aa3d;
+}
+
+.bg-custom-complimentary1 {
+  background-color: #3db8aa;
+}
+
+.bg-custom-complimentary2 {
+  background-color: #3d3d3d;
+}
+
+.bg-custom-splitcomplimentary1 {
+  background-color: #3db8aa;
+}
+
+.bg-custom-splitcomplimentary2 {
+  background-color: #b83d89;
+}
+
+.bg-custom-splitcomplimentary3 {
+  background-color: #b86c3d;
+}
+
+.bg-custom-doublecomplimentary1 {
+  background-color: #3db8aa;
+}
+
+.bg-custom-doublecomplimentary2 {
+  background-color: #4bb83d;
+}
+
+.bg-custom-doublecomplimentary3 {
+  background-color: #aa3db8;
+}
+
+.bg-custom-doublecomplimentary4 {
+  background-color: #b83d4b;
+}/*# sourceMappingURL=text-background-colors.css.map */

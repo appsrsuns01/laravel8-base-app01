@@ -1,0 +1,144 @@
+/* GENERAL STYLES */
+/* #region */
+.rs-bg-primary-color {
+  background-color : #80CBC4;
+}
+
+.rs-primary-color {
+  color : #5E35B1;
+}
+
+/* custom placeholder text color */
+.form-control::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+  color: rgba(115, 115, 115, 0.3);
+  opacity: 1; /* Firefox */
+}
+
+.form-control:-ms-input-placeholder { /* Internet Explorer 10-11 */
+  color: rgba(115, 115, 115, 0.3);
+}
+
+.form-control::-ms-input-placeholder { /* Microsoft Edge */
+  color: rgba(115, 115, 115, 0.3);
+}
+
+.main-content-1440-up {
+  padding-left : 15rem!important;
+}
+
+/* custom gradients */
+.gradient-custom-1 {
+  /* fallback for old browsers */
+  background: #a1c4fd;
+
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: -webkit-linear-gradient(to right, rgba(161,196,253,0.5), rgba(194,233,251,0.5));
+
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  background: linear-gradient(to right, rgba(161,196,253,0.5), rgba(194,233,251,0.5))
+}
+
+.gradient-custom-2 {
+  /* fallback for old browsers */
+  background: #c1dfc4;
+
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: -webkit-linear-gradient(to right, rgba(193,223,196,0.5), rgba(224,225,223,0.5));
+
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  background: linear-gradient(to right, rgba(193,223,196,0.5), rgba(224,225,223,0.5))
+}
+
+.gradient-custom-3 {
+  /* fallback for old browsers */
+  background: #256e66;
+
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: -webkit-linear-gradient(to right, rgba(37,110,102,0.45), rgba(166,226,219,0.45));
+
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  background: linear-gradient(to right, rgba(37,110,102,0.45), rgba(166,226,219,0.45))
+}
+
+/* ================= Transition Navbar Hide-Show On Scroll ================= */
+#mdb-navbar {
+  transition: top 1s;
+}
+
+/* #endregion */
+
+
+
+
+/* LOGO STYLE ON LOGIN PAGE*/
+/* #region */
+
+.logo-bounce {
+  position: relative;
+  top: 0;
+  bottom: 1rem;
+  -webkit-animation: smoothbounceball 3s alternate infinite ease-in-out;
+  -moz-animation: smoothbounceball 3s infinite ease-in-out;
+  -ms-animation: smoothbounceball 3s infinite ease-in-out;
+
+  
+}
+
+.logo-bounce img {
+  box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.345);
+  -webkit-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.345);
+  -moz-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.345);
+  -ms-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.345);
+}
+
+@-webkit-keyframes smoothbounceball{
+  from { transform: translate3d(0, 0, 0);}
+  to { transform: translate3d(0, -10px, 0);}
+}
+@-moz-keyframes smoothbounceball{
+  from { transform: translate3d(0, 0, 0);}
+  to { transform: translate3d(0, -10px, 0);}
+}
+@-ms-keyframes smoothbounceball{
+  from { transform: translate3d(0, 0, 0);}
+  to { transform: translate3d(0, -10px, 0);}
+}
+/* #endregion */
+/* End of LOGO STYLE ON LOGIN PAGE  */
+
+
+
+/* mdb 5.1 custom dropdown select  */
+/* #region */
+
+  #select-dropdown-jk .select-dropdown-container {
+    min-width:10rem; 
+  }
+
+  #select-dropdown-jk .select-dropdown {
+    border-radius: 5px 5px 0 0;
+  }
+
+  #select-dropdown-jk .select-option {
+    background-color:#2b374bc2;
+  }
+
+  #select-dropdown-jk .select-options-wrapper {
+    border-radius: 0 0 5px 5px;
+  }
+
+  #select-dropdown-jk .select-option-text {
+    font-size: 0.8rem;
+    color: white;
+  }
+
+  #select-dropdown-jk .select-filter-input {
+    font-size: 0.8rem;
+  }
+
+  #select-dropdown-jk .select-no-results {
+    font-size: 0.8rem;
+  }
+
+/* #endregion */
+/* end of mdb 5.1 custom dropdown select  */
